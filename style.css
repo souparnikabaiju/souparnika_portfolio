@@ -1,0 +1,33 @@
+.card {
+    background-color: lightblue;
+    padding: 20px;
+}
+
+
+.profile {
+    width: 150px;
+    height: 150px;
+}
+
+
+#about {
+    color: green;
+    font-size: 18px;
+}
+
+
+h1 {
+    color: darkblue;
+}
+
+h4 {
+    color: purple;
+}
+
+li {
+    color: blue;
+}
+
+a {
+    color: red;
+}
